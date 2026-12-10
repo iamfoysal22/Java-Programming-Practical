@@ -1,0 +1,44 @@
+JAVA PROGRAMMING PRACTICAL
+Practical No: 01
+Experiment Name: Write a Java program to display personal information like Name, Roll, Class, etc.
+1. Objective
+To learn how to write a simple Java program and display personal information.
+2. Apparatus
+Computer or Laptop
+Java Development Kit (JDK)
+Text Editor or IDE (Eclipse / NetBeans / VS Code)
+Keyboard and Mouse
+3. Working Procedure
+First, turn on the computer.
+Open a text editor or Java IDE.
+Write the Java program to display personal information.
+Save the program with the name StudentInfo.java.
+Compile the program using the Java compiler.
+Run the program.
+Observe the output displayed on the screen.
+4. Program
+The complete Java source code is available in StudentInfo.java.
+public class StudentInfo {
+    public static void main(String[] args) {
+
+        System.out.println("Student Information");
+        System.out.println("-------------------");
+        System.out.println("Name: Your Name");
+        System.out.println("Roll: Your Roll");
+        System.out.println("Class: Your Class");
+        System.out.println("Department: Computer");
+        System.out.println("Subject: Java Programming");
+
+    }
+}
+5. Output
+Student Information
+-------------------
+Name: Your Name
+Roll: Your Roll
+Class: Your Class
+Department: Computer
+Subject: Java Programming
+6. Conclusion
+In this practical, I learned how to write and execute a simple Java program to display personal information using the System.out.println() statement.
+Note: Replace Your Name, Your Roll, and Your Class in StudentInfo.java with your own information before submitting.
